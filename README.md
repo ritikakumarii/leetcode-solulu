@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0455-assign-cookies) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0404-sum-of-left-leaves) |
 | [0449-serialize-and-deserialize-bst](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0449-serialize-and-deserialize-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0509-fibonacci-number) |
@@ -484,9 +487,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0416-partition-equal-subset-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
