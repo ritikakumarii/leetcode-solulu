@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0918-maximum-sum-circular-subarray) |
 | [1137-n-th-tribonacci-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1137-n-th-tribonacci-number) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0076-minimum-window-substring) |
 | [0443-string-compression](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0443-string-compression) |
 | [0449-serialize-and-deserialize-bst](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0449-serialize-and-deserialize-bst) |
+| [0516-longest-palindromic-subsequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0520-detect-capital) |
 | [0784-letter-case-permutation](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0844-backspace-string-compare) |
