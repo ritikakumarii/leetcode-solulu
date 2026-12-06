@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0012-integer-to-roman) |
 | [0038-count-and-say](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0043-multiply-strings) |
+| [0072-edit-distance](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0076-minimum-window-substring) |
 | [0443-string-compression](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0443-string-compression) |
 | [0449-serialize-and-deserialize-bst](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0449-serialize-and-deserialize-bst) |
