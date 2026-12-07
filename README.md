@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0004-median-of-two-sorted-arrays) |
 | [0016-3sum-closest](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0063-unique-paths-ii) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0016-3sum-closest) |
+| [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
 | [0086-partition-list](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0086-partition-list) |
 | [0148-sort-list](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0063-unique-paths-ii) |
@@ -407,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0155-min-stack](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0155-min-stack) |
 | [0445-add-two-numbers-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0445-add-two-numbers-ii) |
@@ -496,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1019-next-greater-node-in-linked-list) |
 ## Knapsack Problem
 |  |
