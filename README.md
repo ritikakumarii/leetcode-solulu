@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0268-missing-number) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0096-unique-binary-search-trees) |
 | [0101-symmetric-tree](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0096-unique-binary-search-trees) |
 | [0101-symmetric-tree](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -252,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0072-edit-distance) |
+| [0096-unique-binary-search-trees](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0322-coin-change) |
@@ -395,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0096-unique-binary-search-trees) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0449-serialize-and-deserialize-bst) |
