@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0063-unique-paths-ii) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0096-unique-binary-search-trees) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0074-search-a-2d-matrix) |
