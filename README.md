@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0583-delete-operation-for-two-strings) |
 | [0746-min-cost-climbing-stairs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0918-maximum-sum-circular-subarray) |
+| [1092-shortest-common-supersequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1092-shortest-common-supersequence) |
 | [1137-n-th-tribonacci-number](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-letter-case-permutation](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0844-backspace-string-compare) |
 | [0899-orderly-queue](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0899-orderly-queue) |
+| [1092-shortest-common-supersequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1451-rearrange-words-in-a-sentence) |
@@ -536,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1143-longest-common-subsequence) |
 ## Longest Increasing Subsequence
 |  |
