@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0063-unique-paths-ii) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0012-integer-to-roman) |
 | [0041-first-missing-positive](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0076-minimum-window-substring) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0149-max-points-on-a-line](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0149-max-points-on-a-line) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0164-maximum-gap) |
@@ -344,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0012-integer-to-roman) |
 | [0038-count-and-say](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0076-minimum-window-substring) |
 | [0443-string-compression](https://github.com/ritikakumarii/leetcode-solulu/tree/master/0443-string-compression) |
