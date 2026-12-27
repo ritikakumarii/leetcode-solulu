@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/ritikakumarii/leetcode-solulu/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -414,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/ritikakumarii/leetcode-solulu/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3477-fruits-into-baskets-ii](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3477-fruits-into-baskets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ritikakumarii/leetcode-solulu/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
